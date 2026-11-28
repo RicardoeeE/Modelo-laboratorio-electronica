@@ -142,7 +142,7 @@
       "formula": "Vout = −1/(RC) ∫ Vin dt",
       "steps": [
         { "n": 1, "title": "Montar",            "text": "R=10 kΩ entre FG y pin 2 (−). C=100 nF entre pin 2 y pin 6. Rf=1 MΩ en paralelo con C (estabilidad DC). PSU ±15 V." },
-        { "n": 2, "title": "Señal senoidal",    "text": "FG: 249 Hz senoidal. CH2 debe ser senoidal, adelantada ≈ +90° respecto a CH1, y con amplitud ≈ Vin/(ωRC). Réplica exacta del experimento del laboratorio." },
+        { "n": 2, "title": "Señal senoidal",    "text": "FG: 249 Hz senoidal. CH2 debe ser senoidal, adelantada ≈ +90° respecto a CH1, y con amplitud ≈ Vin/(ωRC). Basado en el montaje de las prácticas de laboratorio." },
         { "n": 3, "title": "Señal cuadrada",    "text": "Cambia FG a cuadrada: CH2 debe verse como una señal triangular (la integral de una cuadrada)." },
         { "n": 4, "title": "Variar frecuencia", "text": "Sube la frecuencia: la amplitud de salida cae (∝ 1/f). A muy alta frecuencia el op-amp no puede seguir (BW del LM741 ≈ 1 MHz)." }
       ]
